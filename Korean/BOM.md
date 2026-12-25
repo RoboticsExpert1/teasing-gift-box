@@ -1,6 +1,6 @@
 # 약올리는 선물상자 부품표
 
-[English](../English/BOM.md) · [설명서로 돌아가기](README.md)
+[English](../English/BOM.md) · [설명서로 돌아가기](../README.ko.md)
 
 ## 1. 출력 부품
 

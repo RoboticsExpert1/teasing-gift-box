@@ -1,10 +1,10 @@
 # 약올리는 선물상자
 
-[English](../English/README.md)
+[English](README.md) | [한국어](README.ko.md)
 
 <p align="center"><a href="https://youtu.be/dF24eWLKjE8"><img src="https://img.youtube.com/vi/dF24eWLKjE8/maxresdefault.jpg" width="720" alt="영상 보기"></a></p>
 
-<p align="center"><img src="../media/demo.gif" width="400" alt="손이 선물에 다가가자 뚜껑이 탁 닫히는 모습"></p>
+<p align="center"><img src="media/demo.gif" width="400" alt="손이 선물에 다가가자 뚜껑이 탁 닫히는 모습"></p>
 
 선물을 못 꺼내게 하는 선물상자입니다. 뚜껑은 열려 있다가 손이 다가오면 닫힙니다. 손이 멀면 천천히 닫고, 가까우면 탁 닫습니다. 1초 뒤에 다시 열고 다음 도전을 기다립니다.
 
@@ -25,9 +25,9 @@
 
 | 파일 | 내용 |
 |---|---|
-| [santa_box/santa_box.ino](santa_box/santa_box.ino) | 아두이노 스케치, 한국어 주석. 추가 라이브러리 없음. |
-| [BOM.md](BOM.md) | 부품표 전체 (출력 무게와 시간 포함) |
-| [../3D Model](../3D%20Model) | STL 10개와 STEP 1개 |
+| [Korean/santa_box/santa_box.ino](Korean/santa_box/santa_box.ino) | 아두이노 스케치, 한국어 주석. 추가 라이브러리 없음. |
+| [Korean/BOM.md](Korean/BOM.md) | 부품표 전체 (출력 무게와 시간 포함) |
+| [3D Model](3D%20Model) | STL 10개와 STEP 1개 |
 
 ## 출력
 
@@ -85,7 +85,7 @@
 
 ## 올리기
 
-1. 아두이노 IDE에서 `santa_box/santa_box.ino`를 엽니다.
+1. 아두이노 IDE에서 `Korean/santa_box/santa_box.ino`를 엽니다.
 2. 보드는 **Arduino Uno**, 포트는 연결한 포트를 고릅니다.
 3. 업로드합니다. 추가 라이브러리는 없습니다.
 
@@ -146,4 +146,4 @@
 
 ## 라이선스
 
-[LSC 개인 사용 전용 라이선스 v1.1](../LICENSE) (영어 번역: [LICENSE.en.md](../LICENSE.en.md)). 개인의 비상업적 사용은 무료입니다. 회사·기관 사용, 재배포, 이 자료로 만든 콘텐츠의 공개는 사전 서면 허가가 필요합니다(3-1항).
+[LSC 개인 사용 전용 라이선스 v1.1](LICENSE) (영어 번역: [LICENSE.en.md](LICENSE.en.md)). 개인의 비상업적 사용은 무료입니다. 회사·기관 사용, 재배포, 이 자료로 만든 콘텐츠의 공개는 사전 서면 허가가 필요합니다(3-1항).
