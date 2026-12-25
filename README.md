@@ -8,6 +8,8 @@
 
 > **Assembly guide included.** The video shows the parts, the assembly, the wiring and how the code works. The written step-by-step guide is below: [Printing](#printing) · [Wiring](#wiring) · [Assembly](#assembly) · [Upload](#upload) · [First power-on](#first-power-on)
 
+> **STL files are also on GrabCAD.** The same print files will be posted there (link coming soon). You can also get them from [3D Model](3D%20Model) in this repository.
+
 > **Subtitles in 21 languages.** Turn on CC in the video and pick your language: 한국어 (Korean), Dutch, German, Russian, Vietnamese, Bengali, Spanish, Arabic, English, Ukrainian, Italian, Indonesian, Japanese, Chinese (Traditional), Thai, Turkish, Portuguese, Polish, French, Filipino, Hindi.
 
 A gift box that will not let you take the gift. The lid stays open, and when your hand comes close it shuts. A far hand gets a slow close, a near hand gets a snap. One second later it opens again and waits for the next try.
