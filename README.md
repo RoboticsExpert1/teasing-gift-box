@@ -6,6 +6,10 @@
 
 <p align="center"><img src="media/demo.gif" width="400" alt="A hand reaches for the gift and the lid snaps shut"></p>
 
+> **Assembly guide included.** The video shows the parts, the assembly, the wiring and how the code works. The written step-by-step guide is below: [Printing](#printing) · [Wiring](#wiring) · [Assembly](#assembly) · [Upload](#upload) · [First power-on](#first-power-on)
+
+> **Subtitles in 21 languages.** Turn on CC in the video and pick your language: Korean, Dutch, German, Russian, Vietnamese, Bengali, Spanish, Arabic, English, Ukrainian, Italian, Indonesian, Japanese, Chinese (Traditional), Thai, Turkish, Portuguese, Polish, French, Filipino, Hindi.
+
 A gift box that will not let you take the gift. The lid stays open, and when your hand comes close it shuts. A far hand gets a slow close, a near hand gets a snap. One second later it opens again and waits for the next try.
 
 - 1 stepper motor (28BYJ-48), 1 ultrasonic sensor (HC-SR04), 1 Arduino Uno
