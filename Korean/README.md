@@ -2,6 +2,8 @@
 
 [English](../English/README.md)
 
+<p align="center"><a href="https://youtu.be/dF24eWLKjE8"><img src="https://img.youtube.com/vi/dF24eWLKjE8/maxresdefault.jpg" width="720" alt="영상 보기"></a></p>
+
 <p align="center"><img src="../media/demo.gif" width="400" alt="손이 선물에 다가가자 뚜껑이 탁 닫히는 모습"></p>
 
 선물을 못 꺼내게 하는 선물상자입니다. 뚜껑은 열려 있다가 손이 다가오면 닫힙니다. 손이 멀면 천천히 닫고, 가까우면 탁 닫습니다. 1초 뒤에 다시 열고 다음 도전을 기다립니다.
@@ -140,7 +142,7 @@
 
 ## 영상
 
-유튜브: (링크 추가 예정)
+유튜브: https://youtu.be/dF24eWLKjE8
 
 ## 라이선스
 

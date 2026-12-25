@@ -2,6 +2,8 @@
 
 [한국어](../Korean/README.md)
 
+<p align="center"><a href="https://youtu.be/dF24eWLKjE8"><img src="https://img.youtube.com/vi/dF24eWLKjE8/maxresdefault.jpg" width="720" alt="Watch the video"></a></p>
+
 <p align="center"><img src="../media/demo.gif" width="400" alt="A hand reaches for the gift and the lid snaps shut"></p>
 
 A gift box that will not let you take the gift. The lid stays open, and when your hand comes close it shuts. A far hand gets a slow close, a near hand gets a snap. One second later it opens again and waits for the next try.
@@ -140,7 +142,7 @@ The backlash differs from motor to motor, so expect to adjust `CLOSE_DEG` and `O
 
 ## Video
 
-YouTube: (link to be added)
+YouTube: https://youtu.be/dF24eWLKjE8
 
 ## License
 

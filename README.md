@@ -1,5 +1,7 @@
 # Teasing Gift Box · 약올리는 선물상자
 
+<p align="center"><a href="https://youtu.be/dF24eWLKjE8"><img src="https://img.youtube.com/vi/dF24eWLKjE8/maxresdefault.jpg" width="720" alt="Watch the video · 영상 보기"></a></p>
+
 <p align="center"><img src="media/demo.gif" width="400" alt="A hand reaches for the gift and the lid snaps shut"></p>
 
 A 3D-printed gift box that shuts its lid when you reach in. The closer your hand, the faster it shuts.
@@ -29,7 +31,7 @@ The two sketches are the same program. Only the comments differ.
 
 ## Video · 영상
 
-YouTube: (link to be added · 링크 추가 예정)
+YouTube: https://youtu.be/dF24eWLKjE8
 
 ## License · 라이선스
 
