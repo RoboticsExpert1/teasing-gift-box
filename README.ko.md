@@ -29,8 +29,8 @@
 
 | 파일 | 내용 |
 |---|---|
-| [Korean/santa_box/santa_box.ino](Korean/santa_box/santa_box.ino) | 아두이노 스케치, 한국어 주석. 추가 라이브러리 없음. |
-| [Korean/BOM.md](Korean/BOM.md) | 부품표 전체 (출력 무게와 시간 포함) |
+| [한국어/santa_box/santa_box.ino](한국어/santa_box/santa_box.ino) | 아두이노 스케치, 한국어 주석. 추가 라이브러리 없음. |
+| [한국어/BOM.md](한국어/BOM.md) | 부품표 전체 (출력 무게와 시간 포함) |
 | [3D Model](3D%20Model) | STL 10개와 STEP 1개 |
 
 ## 출력
@@ -89,7 +89,7 @@
 
 ## 올리기
 
-1. 아두이노 IDE에서 `Korean/santa_box/santa_box.ino`를 엽니다.
+1. 아두이노 IDE에서 `한국어/santa_box/santa_box.ino`를 엽니다.
 2. 보드는 **Arduino Uno**, 포트는 연결한 포트를 고릅니다.
 3. 업로드합니다. 추가 라이브러리는 없습니다.
 

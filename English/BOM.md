@@ -1,6 +1,6 @@
 # Teasing Gift Box: Bill of Materials
 
-[한국어](../Korean/BOM.md) · [Back to the guide](../README.md)
+[한국어](../한국어/BOM.md) · [Back to the guide](../README.md)
 
 ## 1. Printed parts
 
